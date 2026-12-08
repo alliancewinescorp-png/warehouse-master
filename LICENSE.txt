@@ -1,0 +1,16 @@
+Warehouse_Master — Freeware License
+Copyright (c) 2026 No Anchors (https://noanchors.org)
+
+1. Grant of License
+Warehouse_Master is provided free of charge for personal and commercial use. You may download, install, and run unmodified official release binaries on your own devices.
+
+2. Restrictions
+- You may not sell, rent, lease, sublicense, or bundle Warehouse_Master as part of a paid product or service without prior written permission.
+- You may not decompile, reverse engineer, modify, or redistribute altered versions of the binaries under the Warehouse_Master or No Anchors name.
+- Third-party mirrors/portals may host unmodified official release binaries only with attribution to https://noanchors.org/warehouse-master.html.
+
+3. Privacy Guarantee
+Warehouse_Master runs 100% locally on your own hardware using Windows' native SQLite engine. It contains no telemetry, analytics, tracking pixels, advertising, or hidden network uploads.
+
+4. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR DATA LOSS ARISING FROM USE OF THE SOFTWARE. ALWAYS MAINTAIN MULTIPLE BACKUPS OF YOUR DATABASE.
